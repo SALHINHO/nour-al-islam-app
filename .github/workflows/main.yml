@@ -24,17 +24,13 @@ jobs:
         run: chmod +x gradlew
 
 
-      - name: Generate debug keystore
+      - name: Decode debug keystore
+        env:
+          DEBUG_KEYSTORE_BASE64: ${{ secrets.DEBUG_KEYSTORE_BASE64 }}
         run: |
-          keytool -genkeypair -v \
-            -keystore debug.keystore \
-            -storepass android \
-            -alias androiddebugkey \
-            -keypass android \
-            -keyalg RSA \
-            -keysize 2048 \
-            -validity 10000 \
-            -dname "CN=Android Debug,O=Android,C=US"
+          mkdir -p app
+          echo "$DEBUG_KEYSTORE_BASE64" | base64 --decode > app/debug.keystore
+
 
       - name: Build Debug APK
         run: ./gradlew assembleDebug
