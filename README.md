@@ -34,7 +34,7 @@ You can download the latest release of the **Nour AL Islam** Android app directl
 
 [![Download APK](https://shields.io)](https://github.com)
 
-- **رابط التحميل المباشر | Direct APK Download:** [`Nour AL_Islam.apk`](https://github.com)
+- **رابط التحميل المباشر | Direct APK Download:** [`Nour.AL_Islam.apk`](https://github.com)
 - **صفحة الإصدارات | All Releases:** [GitHub Releases](https://github.com)
 
 ### طريقة التثبيت | Installation
