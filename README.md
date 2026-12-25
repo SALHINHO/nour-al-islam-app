@@ -27,11 +27,22 @@
 | قاعدة البيانات / Backend & Data | Firebase Realtime Database |
 | الذكاء الاصطناعي والتطوير / AI & Tooling | Google AI Studio, Android Studio |
 
-## تحميل التطبيق | Download APK
-يمكنك تنزيل أحدث ملف **APK** جاهز للتثبيت مباشرة من صفحة الإصدارات:  
-Download the latest ready-to-install **APK** directly from the Releases page:
+## التحميل | Download
 
-https://github.com
+يمكنك تحميل أحدث إصدار من تطبيق **نور الإسلام** مباشرة لأجهزة أندرويد:  
+You can download the latest release of the **Nour AL Islam** Android app directly:
+
+[![Download APK](https://shields.io)](https://github.com)
+
+- **رابط التحميل المباشر | Direct APK Download:** [`Nour.AL_Islam.apk`](https://github.com)
+- **صفحة الإصدارات | All Releases:** [GitHub Releases](https://github.com)
+
+### طريقة التثبيت | Installation
+1. اضغط على زر التحميل بالأعلى لتنزيل ملف `Nour.AL_Islam.apk`.  
+   Click the download button above to save `Nour.AL_Islam.apk`.
+2. افتح الملف بعد انتهاء التنزيل، واسمح بالتثبيت من هذا المصدر إذا طلب منك الهاتف ذلك.  
+   Open the downloaded file and allow installation from this source if prompted.
+
 
 ## التشغيل المحلي | Local Setup
 1. استنسخ المستودع إلى جهازك / Clone the repository:
