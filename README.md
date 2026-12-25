@@ -26,17 +26,14 @@
 | نظام البناء والإعداد / Build & Config | Gradle Kotlin DSL, TOML, JSON |
 | قاعدة البيانات / Backend & Data | Firebase Realtime Database |
 | الذكاء الاصطناعي والتطوير / AI & Tooling | Google AI Studio, Android Studio |
-
 ## التحميل | Download
 
-يمكنك تحميل أحدث إصدار من تطبيق **نور الإسلام** مباشرة لأجهزة أندرويد:  
-You can download the latest release of the **Nour AL Islam** Android app directly:
+يمكنك تحميل أحدث إصدار من تطبيق نور الإسلام مباشرة لأجهزة أندرويد:
+You can download the latest release of the Nour AL Islam Android app directly:
 
-[![Download APK](https://shields.io)](https://github.com)
-
-- **رابط التحميل المباشر [تحميل التطبيق مباشرة | Download APK](https://github.com)
-
+- **رابط التحميل المباشر | Direct Download:** [تحميل التطبيق مباشرة | Download APK](https://github.com)
 - **صفحة الإصدارات | All Releases:** [GitHub Releases](https://github.com)
+
 
 ### طريقة التثبيت | Installation
 1. اضغط على زر التحميل بالأعلى لتنزيل ملف `Nour.AL_Islam.apk`.  
