@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/sunnah_widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_accent">
+
+    <ImageView
+        android:id="@+id/sunnah_widget_pattern"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/sunnah_widget_badge"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="سُنة نبوية"
+            android:textColor="#B4A4F5"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/sunnah_widget_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="صلاة الضحى"
+            android:textColor="#F3F1F8"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/sunnah_widget_body"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="4dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:lineSpacingExtra="1dp"
+            android:maxLines="3"
+            android:text="ركعتان بعد الشروق بربع ساعة حتى قبيل الظهر."
+            android:textColor="#D8D2E6"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/sunnah_widget_virtue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="تجزئ عن ٣٦٠ صدقة"
+            android:textColor="#B4A4F5"
+            android:textSize="9sp" />
+    </LinearLayout>
+</FrameLayout>

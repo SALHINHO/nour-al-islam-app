@@ -1,0 +1,54 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+*.pem
+*.p12
+
+# Firebase / local app credentials (do not commit to public repos)
+google-services.json
+app/google-services.json
+app/src/main/res/values/firebase_applet_config.xml
+
+# Keystores & signing files
+*.keystore
+*.jks
+*.keystore.base64
+debug.keystore
+debug.keystore.base64
+my-upload-key.jks
+keystore.properties
+
+# Android & Gradle build outputs
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+local.properties
+/build/
+build/
+app/build/
+.build-outputs/
+/captures
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Web / tooling artifacts (if present)
+node_modules/
+dist/
+
+# IDE & OS metadata
+.idea/
+.DS_Store
+Thumbs.db
+
+# AI Studio internal workspace & uploaded personal media
+.aistudio/
+public/assets/aistudio/

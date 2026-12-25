@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="260dp"
+    android:height="32dp"
+    android:viewportWidth="260"
+    android:viewportHeight="32">
+    <!-- Base track -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M24,16 L236,16"
+        android:strokeWidth="3"
+        android:strokeColor="#3B354E"
+        android:strokeLineCap="round" />
+    <!-- Progressed accent track -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M130,16 L236,16"
+        android:strokeWidth="3.5"
+        android:strokeColor="#E3C98D"
+        android:strokeLineCap="round" />
+    <!-- Inactive dots -->
+    <path android:fillColor="#3B354E" android:pathData="M24,11 A5,5 0 1,1 23.99,11 Z" />
+    <path android:fillColor="#3B354E" android:pathData="M77,11 A5,5 0 1,1 76.99,11 Z" />
+    <path android:fillColor="#3B354E" android:pathData="M183,11 A5,5 0 1,1 182.99,11 Z" />
+    <path android:fillColor="#3B354E" android:pathData="M236,11 A5,5 0 1,1 235.99,11 Z" />
+    <!-- Active glowing dot -->
+    <path android:fillColor="#55E3C98D" android:pathData="M130,5 A11,11 0 1,1 129.99,5 Z" />
+    <path android:fillColor="#E3C98D" android:pathData="M130,10 A6,6 0 1,1 129.99,10 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M130,13.5 A2.5,2.5 0 1,1 129.99,13.5 Z" />
+</vector>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">نور الإسلام</string>
+    <string name="app_subtitle">القرآن الكريم • التفسير • الحديث • الفتوى</string>
+    <string name="tab_quran">القرآن الكريم</string>
+    <string name="tab_tafsir">التفسير</string>
+    <string name="tab_hadith">الحديث الشريف</string>
+    <string name="tab_fatwa">اسأل عن فتوى</string>
+    <string name="prayer_times_title">مواقيت الصلاة</string>
+    <string name="next_prayer_prefix">الصلاة القادمة:</string>
+    <string name="detect_location">تحديد موقعي</string>
+    <string name="continue_reading">متابعة القراءة</string>
+    <string name="last_read_label">آخر موضع قراءة</string>
+    <string name="bookmarks_title">الإشارات المرجعية</string>
+    <string name="search_surah_hint">ابحث عن السورة بالاسم أو الرقم...</string>
+    <string name="tafsir_title">التفسير الميسر</string>
+    <string name="select_surah">اختر السورة</string>
+    <string name="select_ayah">اختر الآية</string>
+    <string name="hadith_of_the_day">حديث اليوم</string>
+    <string name="search_hadith_hint">ابحث في الأحاديث الشريفة...</string>
+    <string name="fatwa_title">مساعد الفتوى الشرعية</string>
+    <string name="fatwa_input_hint">اكتب سؤالك الفقهي أو الشرعي هنا...</string>
+    <string name="fatwa_disclaimer">تنبيه: هذه الإجابة استرشادية مولدة بالذكاء الاصطناعي بناءً على المصادر الشرعية، وفي المسائل الدقيقة والخاصة يُنصح بمراجعة دار الإفتاء أو أهل العلم المختصين.</string>
+    <string name="copy_action">نسخ</string>
+    <string name="share_action">مشاركة</string>
+    <string name="copied_toast">تم النسخ إلى الحافظة</string>
+    <string name="retry_action">إعادة المحاولة</string>
+    <string name="back_action">رجوع</string>
+</resources>

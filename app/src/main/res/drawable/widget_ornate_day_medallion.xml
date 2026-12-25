@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Subtle inner circle fill -->
+    <path
+        android:fillColor="#D9171420"
+        android:pathData="M50,14 A36,36 0 1,1 49.99,14 Z" />
+    <!-- 8-point Islamic star square 1 -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M24,24 L76,24 L76,76 L24,76 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#E3C98D" />
+    <!-- 8-point Islamic star square 2 (rotated 45 deg) -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M50,13 L87,50 L50,87 L13,50 Z"
+        android:strokeWidth="2"
+        android:strokeColor="#E3C98D" />
+    <!-- Inner lavender ring -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M50,24 A26,26 0 1,1 49.99,24 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#99B9A8FA" />
+</vector>

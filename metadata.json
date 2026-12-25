@@ -1,0 +1,6 @@
+{
+  "name": "نور الإسلام",
+  "description": "تطبيق إسلامي شامل للقرآن الكريم، التفسير الميسر، الحديث الشريف، مواقيت الصلاة، ومساعد الفتوى الذكي باللغة العربية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
