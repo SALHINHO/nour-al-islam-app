@@ -31,8 +31,8 @@
 يمكنك تحميل أحدث إصدار من تطبيق نور الإسلام مباشرة لأجهزة أندرويد:
 You can download the latest release of the Nour AL Islam Android app directly:
 
-- **رابط التحميل المباشر | Direct Download:** [تحميل التطبيق مباشرة | Download APK](https://github.com)
-- **صفحة الإصدارات | All Releases:** [GitHub Releases](https://github.com)
+- **رابط التحميل المباشر | Direct Download:** [تحميل التطبيق مباشرة | Download APK](https://github.com/SALHINHO/nour-al-islam-app/releases/download/v1.0.0/Nour.AL_Islam.apk)
+- **صفحة الإصدارات | All Releases:** [GitHub Releases](https://github.com/SALHINHO/nour-al-islam-app/releases)
 
 
 ### طريقة التثبيت | Installation
